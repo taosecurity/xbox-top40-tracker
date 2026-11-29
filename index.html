@@ -6,7 +6,7 @@
 <title>Xbox Top 40 Tracker</title>
 <meta name="description" content="This page charts the weekly TrueAchievements Xbox top-40 ranks of Starfield, Cyberpunk 2077, Fallout, Skyrim, Baldur's Gate 3 and more, and has scored them since September 2023.">
 <style>
-/* House style (SiteStyle kit, 2026-11-29): theme, base, menu, panels, What's new, footer and phone layout come from the kit.
+/* House style (2026-11-29): theme, base, menu, panels, What's new, footer and phone layout come from the kit.
    Charts are SVG drawn from the embedded data: one highlighted game against gray context lines. */
 :root {
   --bg: #f5f6f8; --surface: #ffffff; --panel2: #edf0f5; --fg: #1b2130; --muted: #5b6476; --line: #dce0e8; --accent: #2f56c9;
@@ -191,7 +191,7 @@ th.c[class*="g-"] { box-shadow: inset 0 -3px 0 var(--gcol); }
 </nav>
 <main>
 <header id="top">
-<p class="eyebrow">168 weeks &middot; 2023-09-03 to 2026-11-23 &middot; 11 games &middot; built 2026-11-29 16:43 UTC</p>
+<p class="eyebrow">168 weeks &middot; 2023-09-03 to 2026-11-23 &middot; 11 games &middot; built 2026-11-29 17:03 UTC</p>
 <h1>Xbox Top 40 Tracker</h1>
 <p class="lede">This page shows how Starfield and ten other big RPG and open-world games place each week in the TrueAchievements Xbox top 40. It charts each game's rank, its score over time and how it compares with the others. Starfield's place on the Microsoft Store "most popular" list is tracked alongside.</p>
 <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a>, <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
@@ -481,9 +481,8 @@ th.c[class*="g-"] { box-shadow: inset 0 -3px 0 var(--gcol); }
 })();
 </script>
 <script>
-/* SiteStyle house kit: spy.js (2026-11-29)
-   Lights the menu link of the section in view. This is the Development Hub's script (StarfieldEssentialsHub\build.py,
-   SPY, hub 0e274e3, after five code-review rounds) made generic. Inline it in a <script> at the end of <body>;
+/* Menu highlight (2026-11-29)
+   Lights the menu link of the section in view. It is the same script on every Richard Presents page. Inline it in a <script> at the end of <body>;
    it has no dependencies and changes nothing but the links' "active" class and aria-current.
 
    Settings, as attributes on the menu element (all optional):
