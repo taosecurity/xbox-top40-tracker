@@ -111,7 +111,7 @@ th.c { font-weight: 600; }
 td.lead { font-weight: 600; white-space: nowrap; }
 tr.nodata td { color: var(--muted); font-style: italic; }
 .heat { background: color-mix(in srgb, var(--gcol, var(--accent)) var(--p), transparent); }
-/* one colour per game: a golden-angle hue from the house pastel set, given in games.csv order (build.py GAMECSS) */
+/* one colour per game: a golden-angle hue from the house pastel set, given in games.csv order */
 .g-Starfield { --gh: 235.0; --gcol: hsl(235.0 60% var(--line-l)); }
 .g-C2077 { --gh: 182.5; --gcol: hsl(182.5 60% var(--line-l)); }
 .g-Skyrim { --gh: 320.0; --gcol: hsl(320.0 60% var(--line-l)); }
@@ -196,11 +196,11 @@ th.c[class*="g-"] { box-shadow: inset 0 -3px 0 var(--gcol); }
 </nav>
 <main>
 <header id="top">
-<p class="eyebrow">169 weeks &middot; 2023-09-03 to 2026-11-30 &middot; 11 games &middot; built 2026-12-03 17:14 UTC</p>
+<p class="eyebrow">169 weeks &middot; 2023-09-03 to 2026-11-30 &middot; 11 games &middot; built 2026-12-03 23:56 UTC</p>
 <h1>Xbox Top 40 Tracker</h1>
 <p class="lede">This page shows how Starfield and ten other big RPG and open-world games place each week in the TrueAchievements Xbox top 40. It charts each game's rank, its score over time and how it compares with the others. Starfield's place on the Microsoft Store "most popular" list is tracked alongside.</p>
 <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a>, <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
-<p class="byline">More Starfield tools and references are on the <a href="https://taosecurity.github.io/">Richard Presents Development Hub</a>.</p>
+<p class="byline">More Starfield tools and references are on the <a href="https://taosecurity.github.io/" target="_blank" rel="noopener">Richard Presents Development Hub</a>.</p>
 <div class="stats" id="summary"><div class="stat" style="--h:205"><b>#17</b><span>Cyberpunk 2077, the best placed of the 11 games this week (23 Nov 2026)</span></div><div class="stat" style="--h:140"><b>1,267</b><span>total points for Starfield, the most of the 11 games</span></div><div class="stat" style="--h:45"><b>7.6</b><span>points per week for Starfield since release, the best rate</span></div><div class="stat" style="--h:320"><b>#179</b><span>Starfield on the Microsoft Store most popular list (30 Nov 2026)</span></div></div>
 </header>
 
@@ -212,7 +212,7 @@ th.c[class*="g-"] { box-shadow: inset 0 -3px 0 var(--gcol); }
   </ul>
 </section>
 
-<!-- What's new (user, 2026-11-20): dated news, newest first, in full sentences. Add an item when the page changes
+<!-- What's new: dated news, newest first, in full sentences. Add an item when the page changes
      in a way a reader would notice; a new week is shown under This week. -->
 <section id="news" class="cat news" style="--h:25">
 <h2>What's new</h2>
@@ -319,7 +319,7 @@ th.c[class*="g-"] { box-shadow: inset 0 -3px 0 var(--gcol); }
   var NS = 'http://www.w3.org/2000/svg';
   var sel = {}; sel[D.order[0]] = true;   /* games highlighted on the main chart */
   function col(c) { return 'hsl(' + D.hue[c] + ' 60% var(--' + (D.alt[c] ? 'line-l2' : 'line-l') + '))'; }
-  /* names and notes from the CSVs go into tooltip HTML, so escape them (review 2026-11-21) */
+  /* names and notes from the CSVs go into tooltip HTML, so escape them */
   function escH(s) { return String(s).replace(/[&<>"']/g, function (ch) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[ch]; }); }
   function sw(c) { return '<i class="sw" style="background:' + col(c) + '"></i>'; }
   function el(name, attrs, parent) {
@@ -505,7 +505,7 @@ th.c[class*="g-"] { box-shadow: inset 0 -3px 0 var(--gcol); }
    it has no dependencies and changes nothing but the links' "active" class and aria-current.
 
    Settings, as attributes on the menu element (all optional):
-     data-spy="a.sec"      which links inside the menu take part (default: every a[href^="#"]). The hub uses
+     data-spy="a.sec"      which links inside the menu take part (default: every a[href^="#"]). A page can use
                            a.sec so the indented card links never light up.
      data-spy-line="100"   how far from the top of the window, in px, a section's top must reach to count as
                            "in view" (default 100). Keep it larger than the sections' scroll-margin-top, so a
