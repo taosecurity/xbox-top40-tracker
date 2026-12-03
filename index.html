@@ -70,6 +70,11 @@ section.cat > h2 { padding-bottom: 6px; border-bottom: 1px solid hsl(var(--h) va
 section.cat ul { margin: 0; padding-left: 1.25em; display: grid; gap: 6px; }
 section.cat code, section.cat pre { background: hsl(var(--h) var(--tint-th-s) var(--tint-th-l)); }
 section.news { --h: 25; }
+/* Richard is modding panel: hue 350, with a brighter rose in the dark theme. */
+section.mods { --h: 350; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) section.mods {
+  --tint-s: 42%; --tint-l: 24%; --tint-bd-s: 38%; --tint-bd-l: 35%; } }
+:root[data-theme="dark"] section.mods { --tint-s: 42%; --tint-l: 24%; --tint-bd-s: 38%; --tint-bd-l: 35%; }
 footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1px solid var(--line); padding-top: 14px; display: grid; gap: 4px; }
 code { font: 13px var(--mono); background: var(--panel2); padding: 1px 4px; border-radius: 4px; overflow-wrap: anywhere; }
 ul.bul { margin: 0; padding-left: 1.3em; display: grid; gap: 6px; }
@@ -191,7 +196,7 @@ th.c[class*="g-"] { box-shadow: inset 0 -3px 0 var(--gcol); }
 </nav>
 <main>
 <header id="top">
-<p class="eyebrow">169 weeks &middot; 2023-09-03 to 2026-11-30 &middot; 11 games &middot; built 2026-12-01 22:09 UTC</p>
+<p class="eyebrow">169 weeks &middot; 2023-09-03 to 2026-11-30 &middot; 11 games &middot; built 2026-12-03 15:59 UTC</p>
 <h1>Xbox Top 40 Tracker</h1>
 <p class="lede">This page shows how Starfield and ten other big RPG and open-world games place each week in the TrueAchievements Xbox top 40. It charts each game's rank, its score over time and how it compares with the others. Starfield's place on the Microsoft Store "most popular" list is tracked alongside.</p>
 <p class="byline">By <a href="https://github.com/taosecurity" target="_blank" rel="noopener">Richard Bejtlich</a>, <a href="https://www.youtube.com/@RichardBejtlich" target="_blank" rel="noopener">Richard Presents Starfield Essentials</a> on YouTube</p>
@@ -199,18 +204,27 @@ th.c[class*="g-"] { box-shadow: inset 0 -3px 0 var(--gcol); }
 <div class="stats" id="summary"><div class="stat" style="--h:205"><b>#17</b><span>Cyberpunk 2077, the best placed of the 11 games this week (23 Nov 2026)</span></div><div class="stat" style="--h:140"><b>1,267</b><span>total points for Starfield, the most of the 11 games</span></div><div class="stat" style="--h:45"><b>7.6</b><span>points per week for Starfield since release, the best rate</span></div><div class="stat" style="--h:320"><b>#179</b><span>Starfield on the Microsoft Store most popular list (30 Nov 2026)</span></div></div>
 </header>
 
+<section id="richards-mods" class="cat mods" style="--h: 350">
+  <h2>Richard is modding</h2>
+  <ul>
+    <li>Try Richard's mods at <a href="https://creations.bethesda.net/en/starfield/all?author_displayname=taosecurity">Creations</a> and <a href="https://www.nexusmods.com/profile/taosecurity/mods">Nexus Mods</a>.</li>
+    <li>Need help with Richard's mods? Visit <a href="https://taosecurity.github.io/starfield-help-richard-help-you/">Help Richard Help You</a>.</li>
+  </ul>
+</section>
+
 <!-- What's new (user, 2026-11-20): dated news, newest first, in full sentences. Add an item when the page changes
      in a way a reader would notice; a new week is shown under This week. -->
 <section id="news" class="cat news" style="--h:25">
 <h2>What's new</h2>
 <ul class="bul">
+<li><strong>2026-12-03.</strong> The page now has a Richard is modding panel that links to Richard's mods at Creations and Nexus Mods, and to Help Richard Help You.</li>
 <li><strong>2026-11-29.</strong> The page now has the same look as the other Richard Presents pages: the same menu, What's new panel, section panels and footer.</li>
 <li><strong>2026-11-16.</strong> The week of 2026-11-16 was added. That week Starfield placed #143 on the Microsoft Store most popular list.</li>
-<li><strong>2026-11-14.</strong> The rank and store charts now mark the releases of Shattered Space and of the Free Lanes update with the Terran Armada.</li>
 </ul>
 <details class="news-older">
-  <summary style="cursor: pointer; color: var(--muted)">Earlier changes (1)</summary>
+  <summary style="cursor: pointer; color: var(--muted)">Earlier changes (2)</summary>
   <ul class="bul">
+    <li><strong>2026-11-14.</strong> The rank and store charts now mark the releases of Shattered Space and of the Free Lanes update with the Terran Armada.</li>
     <li><strong>2026-11-14.</strong> This page went live on GitHub Pages.</li>
   </ul>
 </details>
