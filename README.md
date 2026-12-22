@@ -45,4 +45,4 @@ Richard Bejtlich of [Richard Presents Starfield Essentials](https://www.youtube.
 
 This is an unofficial page, not made or endorsed by TrueAchievements, Microsoft or any game's publisher.
 
-The page is a single self-contained `index.html` with no external dependencies, and all its data is built in. Its code (layout and charts) is MIT licensed; see [LICENSE](LICENSE).
+The page is `index.html`, with its styles and scripts in `assets/` and no external dependencies, and all its data is built in. Its code (layout and charts) is MIT licensed; see [LICENSE](LICENSE).
