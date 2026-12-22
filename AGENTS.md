@@ -7,7 +7,7 @@ Instructions for AI assistants working with this repository.
    - Use it to answer questions such as "How has Starfield ranked this year?" or "Which of these games has charted best since release?".
    - It is not a live feed. The ranks are typed in by hand about once a week.
 2. **Prerequisites:** to view it, any current web browser. To read its data with the command below, Python 3.9 or later (standard library only).
-3. **Install:** none. Get a copy with `git clone https://github.com/taosecurity/xbox-top40-tracker.git`, or download `index.html`.
+3. **Install:** none. Get a copy with `git clone https://github.com/taosecurity/xbox-top40-tracker.git`, or download the whole repository as a zip file, because the page needs the styles and scripts in `assets/`.
 4. **Prove it works:** open `index.html` in a browser, or run this from the repo folder. It prints the number of weeks and the newest week, for example `166 2026-11-09`.
    ```
    python -c "import json,re;d=json.loads(re.search(r'id=\"xt-data\" type=\"application/json\">(.*?)</script>',open('index.html',encoding='utf-8').read(),re.S).group(1));print(len(d['weeks']),d['weeks'][-1])"
