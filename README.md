@@ -35,7 +35,7 @@ What's new: see the top of the [live page](https://taosecurity.github.io/xbox-to
   - Ranks come from the weekly [TrueAchievements Xbox chart](https://www.trueachievements.com/xbox-chart), which ranks games by play time across a large sample of Xbox accounts.
   - Store places come from the [Microsoft Store most popular Xbox games](https://www.microsoft.com/en-us/store/most-popular/games/xbox?skipitems=100&source=lp&target=games..all) list.
   - Both are typed in by hand each week.
-- The page's "About this data" section lists known gaps, such as missing weeks and weeks with no chart.
+- The page's "About this page" section lists known gaps, such as missing weeks and weeks with no chart.
 
 ## Found a mistake?
 
