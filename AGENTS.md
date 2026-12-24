@@ -10,9 +10,9 @@ Instructions for AI assistants working with this repository.
 3. **Install:** none. Get a copy with `git clone https://github.com/taosecurity/xbox-top40-tracker.git`, or download the whole repository as a zip file, because the page needs the styles and scripts in `assets/`.
 4. **Prove it works:** open `index.html` in a browser, or run this from the repo folder. It prints the number of weeks and the newest week, for example `166 2026-11-09`.
    ```
-   python -c "import json,re;d=json.loads(re.search(r'id=\"xt-data\" type=\"application/json\">(.*?)</script>',open('index.html',encoding='utf-8').read(),re.S).group(1));print(len(d['weeks']),d['weeks'][-1])"
+   python -c "import json,re;d=json.loads(re.search(r'type=\"application/json\" id=\"xt-data\">(.*?)</script>',open('index.html',encoding='utf-8').read(),re.S).group(1));print(len(d['weeks']),d['weeks'][-1])"
    ```
-5. **Data:** all of it is in the page, in `<script id="xt-data" type="application/json">`. The fields are:
+5. **Data:** all of it is in the page, in `<script type="application/json" id="xt-data">`. The fields are:
    - `weeks`: chart dates, oldest first, as YYYY-MM-DD.
    - `ta`: whether TrueAchievements published a chart that week (true or false).
    - `order`: game codes, best total score first.
