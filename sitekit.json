@@ -10,6 +10,12 @@
   "xt.js": "assets/xt.f7f877df5c.js"
  },
  "csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'",
+ "facts": {
+  "counts": [
+   "11 games"
+  ],
+  "game": ""
+ },
  "files": [
   ".nojekyll",
   "assets/games.47e4129348.css",
@@ -22,12 +28,12 @@
   "assets/xt.f7f877df5c.js",
   "index.html"
  ],
- "fingerprint": "sha256:58776cbd4d68fe185e1b8b73f0bfaebc128cf79226b86022c8c60464c7d714ac",
+ "fingerprint": "sha256:5bd79c9d121ae89766b6697d527d5cfa65dd1c216d6e50f292518f38be88b6d7",
  "kit": "1",
  "pages": {
   "index.html": {
-   "date": "2026-12-23",
-   "hash": "bdfcadab3cc0ec2525879e9ca8de4f95582f2afb0591726191602f3467bad78b"
+   "date": "2026-12-24",
+   "hash": "430f03d0b278779a61f9502523c9d5a1503ce1a137eb4a69b289f91bdddf62ed"
   }
  },
  "schema": 1
