@@ -37,12 +37,14 @@ What's new: see the top of the [live page](https://taosecurity.github.io/xbox-to
   - Both are typed in by hand each week.
 - The page's "About this data" section lists known gaps, such as missing weeks and weeks with no chart.
 
-Found a mistake? Open an issue: https://github.com/taosecurity/xbox-top40-tracker/issues
+## Found a mistake?
 
-## Credits and License
+Open an issue: https://github.com/taosecurity/xbox-top40-tracker/issues
+
+## Credits and license
 
 Richard Bejtlich of [Richard Presents Starfield Essentials](https://www.youtube.com/@RichardBejtlich) made this page. I am the developer, and Claude is the programmer. More Starfield tools and references are on the [Richard Presents Development Hub](https://taosecurity.github.io/).
 
 This is an unofficial page, not made or endorsed by TrueAchievements, Microsoft or any game's publisher.
 
-The page is `index.html`, with its styles and scripts in `assets/` and no external dependencies, and all its data is built in. Its code (layout and charts) is MIT licensed; see [LICENSE](LICENSE).
+The page is `index.html`, with its styles and scripts in `assets/` and no external dependencies, and all its data is built in. Its code (layout and charts) is MIT licensed; see [LICENSE](LICENSE). Starfield and its names, text and data belong to their owners.
