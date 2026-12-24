@@ -176,9 +176,11 @@
 
   function drawAll() { drawMain(); drawMultiples(); drawStore(); }
   drawAll();
-  var rt, lastW = window.innerWidth;
-  window.addEventListener('resize', function () {
-    if (window.innerWidth === lastW) return;
-    lastW = window.innerWidth; clearTimeout(rt); rt = setTimeout(drawAll, 150);
-  });
+  // redraw when the page column changes width: a window resize, Hide menu or Show menu (also a menu already hidden
+  // when the page opens, which the menu script applies after these charts are drawn)
+  var rt, column = document.querySelector('main'), lastW = column.clientWidth;
+  new ResizeObserver(function () {
+    if (column.clientWidth === lastW) return;
+    lastW = column.clientWidth; clearTimeout(rt); rt = setTimeout(drawAll, 150);
+  }).observe(column);
 })();
