@@ -143,7 +143,9 @@
   syncPick();
 
   function drawMultiples() {
-    var wrap = document.getElementById('multiples'); wrap.innerHTML = '';
+    var wrap = document.getElementById('multiples');
+    wrap.style.minHeight = wrap.offsetHeight + 'px';   // so emptying it doesn't move a reader further down the page
+    wrap.innerHTML = '';
     D.order.forEach(function (c) {
       var card = document.createElement('div'); card.className = 'panel g-' + c;
       var h = document.createElement('h3'); h.textContent = D.names[c]; card.appendChild(h);
@@ -154,6 +156,7 @@
         aria: D.names[c] + ' weekly rank', series: [{key: c, values: D.ranks[c], hl: true, col: col(c)}],
         tip: function (i) { return rankTip(i, c); }});
     });
+    wrap.style.minHeight = '';
   }
 
   function drawStore() {
