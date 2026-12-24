@@ -156,7 +156,7 @@
         aria: D.names[c] + ' weekly rank', series: [{key: c, values: D.ranks[c], hl: true, col: col(c)}],
         tip: function (i) { return rankTip(i, c); }});
     });
-    wrap.style.minHeight = '';
+    wrap.removeAttribute('style');
   }
 
   function drawStore() {
